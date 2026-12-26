@@ -158,3 +158,74 @@ main{
     font-size: 0.9rem;
     
 }
+/* Tablet */
+@media screen and (max-width: 768px) {
+
+    .header {
+        padding: 40px 15px;
+    }
+
+    .header .logo {
+        font-size: 2rem;
+        letter-spacing: 0.3rem;
+    }
+
+    .products-section {
+        padding: 25px 10px;
+    }
+
+    .section-header h2 {
+        font-size: 1.7rem;
+    }
+
+    .child {
+        min-width: 220px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+
+    .header {
+        padding: 30px 10px;
+    }
+
+    .header .logo {
+        font-size: 1.5rem;
+        letter-spacing: 0.15rem;
+    }
+
+    .header .subtitle {
+        font-size: 0.9rem;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .products-section {
+        padding: 20px 5px;
+    }
+
+    .row {
+        margin: 0;
+    }
+
+    .child {
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+
+    .card-content {
+        padding: 15px;
+    }
+
+    .card-image {
+        height: 200px;
+    }
+
+    .product-footer {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}
