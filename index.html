@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,98 +6,137 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Shop</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/style.css">
 </head>
 
 <body>
 
     <main>
-        <!-- Header section -->
+
+        <!-- Header -->
         <header class="header">
             <div class="container">
                 <h1 class="logo">My Shop</h1>
-                <p class="subtitle">
-                    View our products
-                </p>
+                <p class="subtitle">View our products</p>
             </div>
         </header>
 
-        <!-- Products section -->
+        <!-- Products -->
         <section class="products-section">
+
             <div class="container">
-                <div class="section-header">
+
+                <div class="section-header text-center">
                     <h2>Featured Products</h2>
                     <p>Handpicked items for you</p>
                 </div>
 
-                <div class="row">
+                <!-- Bootstrap Grid -->
+                <div class="row g-4">
+
                     <!-- Product 1 -->
-                    <div class="child">
-                        <div class="product-card">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="product-card h-100">
+
                             <div class="card-image">
-                                <img src="img/img1.webp" alt="Premium Wireless Headphones">
+                                <img src="img/img1.webp" alt="NVIDIA RTX PRO 6000">
                             </div>
+
                             <div class="card-content">
                                 <h3 class="product-title">
-                                    NVIDIA RTX PRO 6000 Blackwell VideoKaart                                </h3>
+                                    NVIDIA RTX PRO 6000 Blackwell VideoKaart
+                                </h3>
+
                                 <p class="product-description">
-                                        Built on Blackwell architecture with 96 GB GDDR7 ECC memory, 24,064 CUDA cores, 5th-gen Tensor Cores, 4th-gen RT Cores, and PCIe Gen 5 x16. Offered in Workstation (600W), Max-Q Workstation (300W), and Server (passive, up to 600W) editions.                                </p>
+                                    Built on Blackwell architecture with 96 GB GDDR7 ECC memory,
+                                    24,064 CUDA cores, 5th-gen Tensor Cores, 4th-gen RT Cores,
+                                    and PCIe Gen 5 x16.
+                                </p>
+
                                 <div class="product-footer">
                                     <span class="price">£19,999.00</span>
-                                    <button class="btn-read-more">Read More</button>
+                                    <button class="btn btn-primary btn-read-more">
+                                        Read More
+                                    </button>
                                 </div>
                             </div>
+
                         </div>
                     </div>
 
                     <!-- Product 2 -->
-                    <div class="child">
-                        <div class="product-card">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="product-card h-100">
+
                             <div class="card-image">
-                                <img src="img/img2.webp" alt="Premium Wireless Headphones">
+                                <img src="img/img2.webp" alt="NVIDIA GeForce RTX 5090">
                             </div>
+
                             <div class="card-content">
                                 <h3 class="product-title">
                                     NVIDIA GeForce RTX 5090
                                 </h3>
+
                                 <p class="product-description">
-                                    ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 BTF OC Edition 512 Bit DLSS 4 Grafische Kaart
+                                    ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 BTF OC Edition
+                                    512 Bit DLSS 4 Grafische Kaart.
                                 </p>
+
                                 <div class="product-footer">
                                     <span class="price">£9,999.00</span>
-                                    <button class="btn-read-more">Read More</button>
+                                    <button class="btn btn-primary btn-read-more">
+                                        Read More
+                                    </button>
                                 </div>
                             </div>
+
                         </div>
                     </div>
 
                     <!-- Product 3 -->
-                    <div class="child">
-                        <div class="product-card">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="product-card h-100">
+
                             <div class="card-image">
-                                <img src="img/img3.webp" alt="Premium Wireless Headphones">
+                                <img src="img/img3.webp" alt="ASUS RTX 4060">
                             </div>
+
                             <div class="card-content">
                                 <h3 class="product-title">
-                                    ASUS Dual Nvidia GeForce RTX 4060 OC Edition 
+                                    ASUS Dual Nvidia GeForce RTX 4060 OC Edition
                                 </h3>
+
                                 <p class="product-description">
-                                    ASUS Dual Nvidia GeForce RTX 4060 OC Edition 8GB GDDR6 Grafische Kaart
+                                    ASUS Dual Nvidia GeForce RTX 4060 OC Edition
+                                    8GB GDDR6 Grafische Kaart.
                                 </p>
+
                                 <div class="product-footer">
                                     <span class="price">£551.00</span>
-                                    <button class="btn-read-more">Read More</button>
+                                    <button class="btn btn-primary btn-read-more">
+                                        Read More
+                                    </button>
                                 </div>
                             </div>
+
                         </div>
                     </div>
 
                 </div>
             </div>
+
         </section>
 
     </main>
 
-</body>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
+</body>
 </html>
+```
