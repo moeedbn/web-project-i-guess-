@@ -229,3 +229,17 @@ main{
         flex-wrap: wrap;
     }
 }
+/* Bootstrap button customization */
+.btn-read-more {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btn-read-more:hover {
+    background: #5667d8;
+    color: white;
+}
